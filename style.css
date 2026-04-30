@@ -1,0 +1,33 @@
+body { 
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+} 
+
+nav { 
+    background: black;
+    padding: 10px;
+    text-align: center;
+}
+
+button { 
+    margin: 5px;
+    padding: 10xp;
+    color: white;
+    background: gray;
+    border: none;
+    cursor: pointer;
+
+} 
+
+button:hover {
+    background: darkgray;
+
+}
+
+#content { 
+    padding: 20xp;
+}
+h1 { 
+    color: #333;
+}
